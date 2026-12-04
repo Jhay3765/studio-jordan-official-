@@ -18,7 +18,7 @@ export default {
       name: "icon",
       title: "Icon Name",
       type: "string",
-      description: "e.g. spotify, youtube, instagram, twitter (used for rendering in frontend)",
+      description: "e.g. spotify, youtube, instagram, twitter (all lowercase)",
     },
     {
       name: "color",

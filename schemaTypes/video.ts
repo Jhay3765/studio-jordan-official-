@@ -14,7 +14,7 @@ export const videoType = defineType({
       name: "videoId",
       type: "string",
       title: "YouTube Video ID",
-      description: "Just the ID part, not the full URL",
+      description: "Just the ID part, everything after the v= in the URL",
       validation: (rule) => rule.required(),
     }),
     defineField({
